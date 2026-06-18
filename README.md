@@ -17,7 +17,7 @@ Concentrated-liquidity LPs juggle five disconnected tools: one dashboard per ven
 
 ## Prior art and how this differs
 
-Single-venue liquidity skills and SDKs already exist (Orca, Raydium, Meteora, Kamino each ship their own), and hosted CLMM rebalancing bots are a crowded market. This skill is an honest **level-up of the seed position-manager pattern**, not a claim of novelty. The differentiators, in one routed package:
+Single-venue liquidity skills/SDKs exist (Orca, Raydium, Meteora, Kamino each ship their own); [agiprolabs/claude-trading-skills](https://github.com/agiprolabs/claude-trading-skills) covers CLMM math *educationally* (`lp-math`, `impermanent-loss`); and hosted CLMM rebalancing bots are a crowded market. None give you live, multi-venue position *management* as one routed skill. This repo is the build-out of the official **`solanabr/position-manager-skill`** seed - an empty stub the bounty explicitly invites contributors to fill - so it is an honest **level-up of that seed pattern**, not a claim of novelty. The differentiators, in one routed package:
 
 1. **Realtime gRPC/websocket out-of-range alerting** that replaces polling.
 2. **IL-vs-HODL + fee-APR backtesting** with an explicit break-even width.
